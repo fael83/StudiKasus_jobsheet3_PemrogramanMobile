@@ -1,2 +1,1 @@
-A sample command-line application with an entrypoint in `bin/`, library code
-in `lib/`, and example unit test in `test/`.
+membuat kalkulator bmi, program hampir sama seperti jobsheet yang saya kerjakan sebelumnya/jobsheet2 tetapi ada perbedaan cara pengerjaannya, seperti dari setiap fitur membuat branch sendiri, dari fitur memasukkan berat badan dan tinggi badan, menghitung total bmi, dan fitur yang belum ada dari jobsheet 2 yaitu ada fitur melihat riwayat total dan hasil bmi, disini menggunakan perulangan dengan cara memberikan pertanyaan ingin menghitung lagi atau tidak, agar bisa memasukkan lebih dari satu data.
