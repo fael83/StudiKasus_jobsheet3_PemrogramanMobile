@@ -44,5 +44,25 @@ void main() {
     print('\n=== Hasil Perhitungan ===');
     print('BMI    : ${bmi.toStringAsFixed(2)}');
     print('Status : $kategori');
+
+    // Simpan ke riwayat
+    riwayat.add({
+      'berat': berat,
+      'tinggi': tinggi,
+      'bmi': bmi,
+      'kategori': kategori
+    });
+
+    // Tanya ulang
+    stdout.write('\nHitung lagi? (y/n): ');
+    hitungLagi = stdin.readLineSync() ?? 'n';
+  }
+
+  // Tampilkan riwayat
+  print('\n===== Riwayat Perhitungan =====');
+
+  for (var data in riwayat) {
+    print(
+        'Berat: ${data['berat']} kg | Tinggi: ${data['tinggi']} cm | BMI: ${data['bmi'].toStringAsFixed(2)} | Status: ${data['kategori']}');
   }
 }
