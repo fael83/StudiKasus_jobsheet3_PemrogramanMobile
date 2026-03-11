@@ -20,5 +20,29 @@ void main() {
       print('Input tidak boleh kurang dari 1!');
       continue;
     }
+
+    // Konversi tinggi ke meter
+    double tinggiMeter = tinggi / 100;
+
+    // Hitung BMI
+    double bmi = berat / (tinggiMeter * tinggiMeter);
+
+    // Menentukan kategori BMI
+    String kategori;
+
+    if (bmi < 18.5) {
+      kategori = 'Kurus';
+    } else if (bmi < 25) {
+      kategori = 'Normal';
+    } else if (bmi < 30) {
+      kategori = 'Gemuk';
+    } else {
+      kategori = 'Obesitas';
+    }
+
+    // Tampilkan hasil
+    print('\n=== Hasil Perhitungan ===');
+    print('BMI    : ${bmi.toStringAsFixed(2)}');
+    print('Status : $kategori');
   }
 }
